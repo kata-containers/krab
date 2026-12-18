@@ -2,63 +2,69 @@
   "schemaVersion": 1,
   "releaseContract": {
     "path": "upstream/architecture.yaml",
-    "status": "prerelease",
-    "notice": "KRAB 0.5.0-rc.1 is prerelease software. Review generated values before deploying."
+    "status": "stable",
+    "notice": "KRAB 0.5.0. Review generated values before deploying."
   },
   "generatedFrom": [
     {
       "id": "kata-deploy-helpers",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/_helpers.tpl",
       "sha256": "8190c8084852c2cacf8a636160616ef9b99d8865419d18fc08acaa53084488a8",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/_helpers.tpl"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/_helpers.tpl"
     },
     {
       "id": "kata-chart",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/Chart.yaml",
-      "sha256": "8ba17a5e8c5e3b8e87a7640f6301955b1a0b271b62f3f483c171fe0e3508f88c",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/Chart.yaml"
+      "sha256": "b6d998d9e382553a7a6d96802266e76b242ddfd4accb330378f6d7897e53df7d",
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/Chart.yaml"
     },
     {
       "id": "kata-values",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/values.yaml",
-      "sha256": "cec659a362fd3e5002125b7668d8c0b2c8b3f6e66118ece2f1e9ce1cc3108e04",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/values.yaml"
+      "sha256": "70beca2d4b2598aaebf63dc6e53d5a687cdbb3c624b5b7b64d061cd66a47847b",
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/values.yaml"
     },
     {
       "id": "kata-node-feature-rule",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/node-feature-rules.yaml",
       "sha256": "78f4a3c50079d90a4362b7380bf231ba841e32cf7084372e5493ba43d83956b0",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/node-feature-rules.yaml"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/node-feature-rules.yaml"
     },
     {
       "id": "kata-versions",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "versions.yaml",
       "sha256": "2d258476ffcb6a26e82435263172f0d908bc00b33aadfcb56e5d1814bd6815f6",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/versions.yaml"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/versions.yaml"
     },
     {
       "id": "kata-nvidia-profile",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-gpu.values.yaml",
       "sha256": "3d1d36b9bc79bb3e7e185a94947e252b17498fd47e0f886524d624b2c20b03ed",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-gpu.values.yaml"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-gpu.values.yaml"
     },
     {
       "id": "nfd-chart",
@@ -263,20 +269,22 @@
     {
       "id": "kata-nvidia-cpu-profile",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-cpu.values.yaml",
       "sha256": "4157bdd5ccd009f62e3fdfa2f4fbccf73003c5f018c2276a4574f3e524a52427",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-cpu.values.yaml"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-nvidia-cpu.values.yaml"
     },
     {
       "id": "kata-tee-profile",
       "repository": "kata-containers/kata-containers",
-      "ref": "88c7c99add1cc861e035595929a68d39d4ae16fb",
+      "ref": "9320643bebdd1a668e3924dca2763521047f418c",
+      "release": "4.5.0",
       "draft": false,
       "path": "tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-tee.values.yaml",
       "sha256": "f3687de7573cd8e2fd284abda50e8aef0252f1c4da39c743cfa8329ce13e639b",
-      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-tee.values.yaml"
+      "sourceUrl": "https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/try-kata-tee.values.yaml"
     }
   ]
 }

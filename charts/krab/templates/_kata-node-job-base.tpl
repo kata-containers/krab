@@ -1,4 +1,4 @@
-{{/* Generated from https://github.com/kata-containers/kata-containers/blob/88c7c99add1cc861e035595929a68d39d4ae16fb/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/_helpers.tpl; do not edit. */}}
+{{/* Generated from https://github.com/kata-containers/kata-containers/blob/9320643bebdd1a668e3924dca2763521047f418c/tools/packaging/kata-deploy/helm-chart/kata-deploy/templates/_helpers.tpl; do not edit. */}}
 {{- define "krab.kata.perNodeJobBase" -}}
 {{- $root := .root -}}
 {{- $stage := .stage -}}

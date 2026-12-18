@@ -53,7 +53,7 @@ The dependency table is generated from [`Chart.yaml`](charts/krab/Chart.yaml):
 | Chart | Version | OCI repository | Enabled when |
 | --- | --- | --- | --- |
 | node-feature-discovery | 0.20.1 | `oci://registry.k8s.io/nfd/charts` | `node-feature-discovery.enabled` |
-| kata-deploy | 0.0.0-dev.88c7c99a | `oci://ghcr.io/kata-containers/kata-deploy-charts` | `kata-deploy.enabled` |
+| kata-deploy | 4.5.0 | `oci://ghcr.io/kata-containers/kata-deploy-charts` | `kata-deploy.enabled` |
 | kata-device-plugin | 0.3.0 | `oci://ghcr.io/kata-containers/kata-device-plugin-charts` | `kata-device-plugin.enabled,nvidia.enabled` |
 | kata-device-provisioner | 0.1.0 | `oci://ghcr.io/kata-containers/kata-device-provisioner-charts` | `kata-device-provisioner.enabled,nvidia.enabled` |
 | intel-tdx-qgs | 0.27.0 | `oci://ghcr.io/intel` | `intel-tdx-qgs.enabled` |
@@ -129,7 +129,7 @@ Install the published pre-check chart to check every Linux node in the cluster:
 ```sh
 helm install krab-precheck \
   oci://ghcr.io/kata-containers/krab-precheck \
-  --version 0.5.0-rc.1 \
+  --version 0.5.0 \
   --timeout 35m \
   --namespace krab-precheck --create-namespace &&
 kubectl --namespace krab-precheck logs \
@@ -294,7 +294,7 @@ For the GPU OR selection instead, use `anyOf: [gpu-cc, gpu-ppcie]` under
 ```sh
 helm upgrade --install krab-conformance \
   oci://ghcr.io/kata-containers/krab-precheck \
-  --version 0.5.0-rc.1 \
+  --version 0.5.0 \
   --namespace krab-conformance --create-namespace \
   --timeout 35m --values conformance-values.yaml
 ```
@@ -486,11 +486,11 @@ Pull requests build the same chart SBOMs and per-architecture pre-flight image
 SBOMs as downloadable workflow artifacts. They also fail if a rendered image is
 missing from a chart SBOM.
 
-For a prerelease, specify its version explicitly when installing with Helm:
+To install a specific release with Helm, specify its version explicitly.
 
 ```sh
 helm upgrade --install krab oci://ghcr.io/kata-containers/krab \
-  --version 0.5.0-rc.1 \
+  --version 0.5.0 \
   --namespace kata-system \
   --create-namespace \
   --values values.yaml
