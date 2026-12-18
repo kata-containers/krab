@@ -2,8 +2,8 @@ apiVersion: v2
 name: krab
 description: Kata Reference Architecture Builder umbrella chart
 type: application
-version: 0.5.0-rc.1
-appVersion: "0.5.0-rc.1"
+version: 0.5.0
+appVersion: "0.5.0"
 home: https://github.com/kata-containers/krab
 sources:
   - https://github.com/kata-containers/krab
@@ -17,10 +17,10 @@ maintainers:
     url: https://github.com/fidencio
 annotations:
   artifacthub.io/license: Apache-2.0
-  artifacthub.io/prerelease: "true"
+  artifacthub.io/prerelease: "false"
   artifacthub.io/changes: |
     - kind: changed
-      description: Pin Kata Containers to commit 88c7c99a.
+      description: Update Kata Containers to 4.5.0.
     - kind: changed
       description: Update kata-device-plugin and fmclient to 0.3.0.
     - kind: changed
@@ -35,7 +35,7 @@ dependencies:
     repository: oci://registry.k8s.io/nfd/charts
     condition: node-feature-discovery.enabled
   - name: kata-deploy
-    version: "0.0.0-dev.88c7c99a"
+    version: "4.5.0"
     repository: oci://ghcr.io/kata-containers/kata-deploy-charts
     condition: kata-deploy.enabled
   - name: kata-device-plugin

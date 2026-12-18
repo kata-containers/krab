@@ -2,6 +2,13 @@
 
 All notable changes to KRAB are documented in this file.
 
+## [0.5.0] - 2026-12-18
+
+### Changed
+
+- Use the Kata Containers 4.5.0 chart and deployment image.
+- Check for Fabric Manager runtime handler changes during chart upgrades.
+
 ## [0.5.0-rc.1] - 2026-12-17
 
 ### Changed
